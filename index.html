@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shinzo Group of Technologies — Technology Products and Platforms Company</title>
+  <meta name="description" content="Shinzo Group of Technologies is a Technology Products and Platforms Company building scalable software products, cloud infrastructure, and enterprise platforms." />
+  <link rel="icon" type="image/png" href="assets/sgt-logo.png" />
+
+  <!-- Clean geometric display & body typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- =====================================================================
+       NAVIGATION BAR
+       Links: Home | Products | About | Our Partners | Support  +  Sign Up
+       ===================================================================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" id="navBrand" aria-label="Shinzo Group of Technologies Home">
+        <img src="assets/sgt-logo.png" alt="SGT Logo" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-name">Shinzo Group</span>
+          <span class="brand-sub">of Technologies</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#products" class="nav-link">Products</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#partners" class="nav-link">Our Partners</a>
+        <a href="#support" class="nav-link">Support</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn-signup" id="openSignupBtn">
+          Sign Up
+          <span class="btn-icon" aria-hidden="true">→</span>
+        </button>
+        <button type="button" class="mobile-menu-toggle" id="mobileMenuBtn" aria-label="Toggle Menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <a href="#home" class="mobile-link">Home</a>
+      <a href="#products" class="mobile-link">Products</a>
+      <a href="#about" class="mobile-link">About</a>
+      <a href="#partners" class="mobile-link">Our Partners</a>
+      <a href="#support" class="mobile-link">Support</a>
+      <button type="button" class="btn-signup mobile-signup" id="mobileSignupBtn">
+        Sign Up <span class="btn-icon" aria-hidden="true">→</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- =====================================================================
+         UPPER HERO SECTION (Placeholder structure — ready to customize later)
+         ===================================================================== -->
+    <section class="hero-band" id="home">
+      <div class="hero-inner container">
+        <div class="hero-emblem-wrap" aria-hidden="true">
+          <img src="assets/sgt-logo.png" alt="" class="hero-subtle-logo" />
+        </div>
+
+        <div class="hero-headline-stage">
+          <span class="float-tag float-tag-left" aria-hidden="true">
+            <svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M1 1L11 5.2L5.8 6.5L4.5 11.2L1 1Z" fill="currentColor"/></svg>
+            Products
+          </span>
+
+          <h1 class="hero-title">
+            Shinzo Group<br />of Technologies
+          </h1>
+
+          <span class="float-tag float-tag-right" aria-hidden="true">
+            <svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M1 1L11 5.2L5.8 6.5L4.5 11.2L1 1Z" fill="currentColor"/></svg>
+            Platforms
+          </span>
+        </div>
+
+        <p class="hero-tagline">Technology Products and Platforms Company</p>
+
+        <div class="hero-cta-row">
+          <a href="#products" class="btn-pill btn-pill-light" id="heroExploreBtn">
+            Explore Products
+            <span class="btn-circle-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Bottom rounded curve creating the dark-over-white card overlap -->
+    </section>
+
+    <!-- =====================================================================
+         4 OVERLAPPING STAT CARDS (Matches reference UI)
+         ===================================================================== -->
+    <section class="stats-section" aria-label="Company Highlights">
+      <div class="container">
+        <div class="stats-grid">
+          <article class="stat-card stat-card-accent">
+            <div class="stat-top">
+              <span class="stat-value">120<span class="stat-plus">+</span></span>
+            </div>
+            <img src="assets/3d-shield-badge.png" alt="" class="stat-float-art" aria-hidden="true" />
+            <p class="stat-label">Enterprise<br />Clients</p>
+          </article>
+
+          <article class="stat-card">
+            <div class="stat-top">
+              <span class="stat-value">650<span class="stat-plus">+</span></span>
+            </div>
+            <p class="stat-label">Deployments<br />Delivered</p>
+          </article>
+
+          <article class="stat-card stat-card-media">
+            <div class="stat-top">
+              <span class="stat-value">99.9<span class="stat-plus">%</span></span>
+            </div>
+            <div class="stat-spark-visual" aria-hidden="true">
+              <svg viewBox="0 0 120 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="sparkGrad" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#FF5A1F" stop-opacity="0.32" />
+                    <stop offset="100%" stop-color="#FF5A1F" stop-opacity="0.02" />
+                  </linearGradient>
+                </defs>
+                <path d="M2 60 C 20 56, 30 38, 48 42 C 66 46, 78 20, 96 22 C 106 23, 114 10, 118 6 L 118 72 L 2 72 Z" fill="url(#sparkGrad)" />
+                <path d="M2 60 C 20 56, 30 38, 48 42 C 66 46, 78 20, 96 22 C 106 23, 114 10, 118 6" stroke="#F04814" stroke-width="2.5" stroke-linecap="round" />
+              </svg>
+            </div>
+            <p class="stat-label">Platform<br />Uptime</p>
+          </article>
+
+          <article class="stat-card">
+            <div class="stat-top">
+              <span class="stat-value">10<span class="stat-plus">+</span></span>
+            </div>
+            <p class="stat-label">Core<br />Platforms</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         CAPABILITIES / "BUILT FOR SCALE" SECTION
+         ===================================================================== -->
+    <section class="section capabilities-section" id="about">
+      <div class="container">
+        <div class="section-head center">
+          <h2 class="section-title">Technology built for growth</h2>
+          <p class="section-subtitle">
+            We design dependable software products and scalable platforms that streamline operations,
+            unlock real-time insights, and power modern businesses.
+          </p>
+          <a href="#support" class="btn-pill btn-pill-accent" id="capabilitiesCtaBtn">
+            Talk to Us
+            <span class="btn-circle-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <div class="capabilities-grid">
+          <article class="capability-item">
+            <div class="cap-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9"/>
+                <path d="M12 7v5l3 2"/>
+              </svg>
+            </div>
+            <h3 class="cap-title">Strategic architecture</h3>
+            <p class="cap-desc">
+              Clean modular foundations engineered for long-term speed, security, and effortless expansion as your product roadmap evolves.
+            </p>
+          </article>
+
+          <article class="capability-item">
+            <div class="cap-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9"/>
+                <path d="M12 16V8m0 0l-3 3m3-3l3 3"/>
+              </svg>
+            </div>
+            <h3 class="cap-title">Platform automation</h3>
+            <p class="cap-desc">
+              Streamlined cloud workflows and unified APIs that eliminate repetitive manual tasks across teams and environments.
+            </p>
+          </article>
+
+          <article class="capability-item">
+            <div class="cap-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/>
+                <path d="M14 3v5h5"/>
+                <path d="M9 13h6M9 17h4"/>
+              </svg>
+            </div>
+            <h3 class="cap-title">Product engineering</h3>
+            <p class="cap-desc">
+              Thoughtful end-to-end interfaces and backend systems tailored around reliability, clarity, and everyday usability.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         PRODUCTS — 3 PASTEL SOLUTION CARDS (Matches reference UI 01 / 02 / 03)
+         ===================================================================== -->
+    <section class="section solutions-section" id="products">
+      <div class="container">
+        <div class="section-head center">
+          <h2 class="section-title">Tailored technology products<br />and platform solutions</h2>
+          <p class="section-subtitle">
+            Modular software products and scalable platforms crafted to simplify complexity and power sustainable digital growth.
+          </p>
+        </div>
+
+        <div class="solutions-grid">
+          <article class="solution-card card-ice">
+            <span class="solution-num">01</span>
+            <h3 class="solution-title">Cloud<br />Platforms</h3>
+            <p class="solution-desc">
+              High-availability infrastructure and orchestration services built for secure, rapid product deployment.
+            </p>
+            <button type="button" class="btn-card-detail" data-product="cloud">
+              View Details
+              <span class="btn-circle-arrow" aria-hidden="true">→</span>
+            </button>
+          </article>
+
+          <article class="solution-card card-amber">
+            <span class="solution-num">02</span>
+            <h3 class="solution-title">Digital<br />Products</h3>
+            <p class="solution-desc">
+              Purpose-built web and mobile software products designed around clean user experiences and measurable value.
+            </p>
+            <button type="button" class="btn-card-detail" data-product="digital">
+              View Details
+              <span class="btn-circle-arrow" aria-hidden="true">→</span>
+            </button>
+          </article>
+
+          <article class="solution-card card-peach">
+            <span class="solution-num">03</span>
+            <h3 class="solution-title">Data &amp; API<br />Ecosystems</h3>
+            <p class="solution-desc">
+              Unified data pipelines and integration gateways connecting your internal tools, partners, and customers.
+            </p>
+            <button type="button" class="btn-card-detail" data-product="data">
+              View Details
+              <span class="btn-circle-arrow" aria-hidden="true">→</span>
+            </button>
+          </article>
+        </div>
+
+        <div class="section-cta-center">
+          <a href="#showcase" class="btn-pill btn-pill-accent" id="viewAllProductsBtn">
+            View Platforms
+            <span class="btn-circle-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         ALTERNATING 3D FEATURE SPLITS (Matches reference UI)
+         ===================================================================== -->
+    <section class="section splits-section">
+      <div class="container">
+        <!-- Row 1: Text Left, 3D Glass Disc Right -->
+        <div class="split-row">
+          <div class="split-content">
+            <h2 class="split-title">Better platforms for<br />digital growth</h2>
+            <p class="split-desc">
+              Combine resilient engineering with flexible architecture so your organization can launch new ideas faster without rebuilding core foundations.
+            </p>
+            <ul class="check-list">
+              <li>
+                <span class="check-icon" aria-hidden="true">✓</span>
+                Modular services designed to scale seamlessly
+              </li>
+              <li>
+                <span class="check-icon" aria-hidden="true">✓</span>
+                Unified observability and performance controls
+              </li>
+              <li>
+                <span class="check-icon" aria-hidden="true">✓</span>
+                Enterprise-grade security from day one
+              </li>
+            </ul>
+            <a href="#support" class="btn-pill btn-pill-accent">
+              Get Started
+              <span class="btn-circle-arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+          <div class="split-media">
+            <img src="assets/3d-platform-disc.png" alt="3D translucent segmented platform disc" class="split-art" />
+          </div>
+        </div>
+
+        <!-- Row 2: 3D Growth Core Left, Text Right -->
+        <div class="split-row split-row-reverse">
+          <div class="split-media">
+            <img src="assets/3d-growth-core.png" alt="3D frosted glass pedestal with growing leaves" class="split-art" />
+          </div>
+          <div class="split-content">
+            <h2 class="split-title">Partner in your<br />technology journey</h2>
+            <p class="split-desc">
+              From early concept validation to production-scale rollout, Shinzo Group of Technologies collaborates closely with teams to turn ambitious plans into working platforms.
+            </p>
+            <ul class="check-list">
+              <li>
+                <span class="check-icon" aria-hidden="true">✓</span>
+                Transparent milestones and clear delivery roadmaps
+              </li>
+              <li>
+                <span class="check-icon" aria-hidden="true">✓</span>
+                Dedicated engineering support post-launch
+              </li>
+              <li>
+                <span class="check-icon" aria-hidden="true">✓</span>
+                Flexible integration with existing ecosystems
+              </li>
+            </ul>
+            <a href="#partners" class="btn-pill btn-pill-accent">
+              Our Partners
+              <span class="btn-circle-arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         OUR PARTNERS — LOGO MARQUEE BAND
+         ===================================================================== -->
+    <section class="partners-band" id="partners" aria-label="Our Partners">
+      <div class="container partners-label-row">
+        <span class="partners-eyebrow">Our Partners</span>
+      </div>
+      <div class="marquee-viewport">
+        <div class="marquee-track">
+          <span class="partner-mark">axon</span>
+          <span class="partner-mark">attracts</span>
+          <span class="partner-mark">nexa</span>
+          <span class="partner-mark">celio</span>
+          <span class="partner-mark">zear</span>
+          <span class="partner-mark">relax</span>
+          <span class="partner-mark">kors</span>
+          <span class="partner-mark">velor</span>
+          <!-- Duplicated for seamless loop -->
+          <span class="partner-mark" aria-hidden="true">axon</span>
+          <span class="partner-mark" aria-hidden="true">attracts</span>
+          <span class="partner-mark" aria-hidden="true">nexa</span>
+          <span class="partner-mark" aria-hidden="true">celio</span>
+          <span class="partner-mark" aria-hidden="true">zear</span>
+          <span class="partner-mark" aria-hidden="true">relax</span>
+          <span class="partner-mark" aria-hidden="true">kors</span>
+          <span class="partner-mark" aria-hidden="true">velor</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         PLATFORM SHOWCASE — 2×2 ROUNDED VISUAL GRID (Matches "Projects")
+         ===================================================================== -->
+    <section class="section showcase-section" id="showcase">
+      <div class="container">
+        <div class="section-head center">
+          <h2 class="section-title">Featured Platforms</h2>
+          <p class="section-subtitle">
+            Together, building reliable products ready for tomorrow.
+          </p>
+        </div>
+
+        <div class="showcase-grid">
+          <button type="button" class="showcase-card" data-product="cloud">
+            <div class="showcase-img-wrap">
+              <img src="assets/showcase-cloud.jpg" alt="Shinzo Cloud Infrastructure visual" />
+            </div>
+            <div class="showcase-meta">
+              <div>
+                <span class="showcase-name">Shinzo Cloud Core</span>
+                <span class="showcase-year">2026</span>
+              </div>
+              <span class="showcase-arrow" aria-hidden="true">↗</span>
+            </div>
+          </button>
+
+          <button type="button" class="showcase-card" data-product="data">
+            <div class="showcase-img-wrap">
+              <img src="assets/showcase-data.jpg" alt="Shinzo Data Analytics visual" />
+            </div>
+            <div class="showcase-meta">
+              <div>
+                <span class="showcase-name">Unified Analytics Suite</span>
+                <span class="showcase-year">2026</span>
+              </div>
+              <span class="showcase-arrow" aria-hidden="true">↗</span>
+            </div>
+          </button>
+
+          <button type="button" class="showcase-card" data-product="digital">
+            <div class="showcase-img-wrap">
+              <img src="assets/showcase-design.jpg" alt="Workspace Platform Design visual" />
+            </div>
+            <div class="showcase-meta">
+              <div>
+                <span class="showcase-name">Modular Design System</span>
+                <span class="showcase-year">2025</span>
+              </div>
+              <span class="showcase-arrow" aria-hidden="true">↗</span>
+            </div>
+          </button>
+
+          <button type="button" class="showcase-card" data-product="gateway">
+            <div class="showcase-img-wrap">
+              <img src="assets/showcase-core.jpg" alt="SGT Integration Hub visual" />
+            </div>
+            <div class="showcase-meta">
+              <div>
+                <span class="showcase-name">SGT Connect Hub</span>
+                <span class="showcase-year">2025</span>
+              </div>
+              <span class="showcase-arrow" aria-hidden="true">↗</span>
+            </div>
+          </button>
+        </div>
+
+        <div class="section-cta-center">
+          <button type="button" class="btn-pill btn-pill-accent" id="showcaseViewAllBtn">
+            View All
+            <span class="btn-circle-arrow" aria-hidden="true">→</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         TESTIMONIALS CAROUSEL (Matches tinted full-width band in reference)
+         ===================================================================== -->
+    <section class="testimonials-band" aria-label="Partner Testimonials">
+      <div class="container">
+        <div class="section-head center">
+          <h2 class="section-title">What our partners<br />say about us</h2>
+        </div>
+
+        <div class="testimonial-stage">
+          <button type="button" class="carousel-btn" id="prevTestimonialBtn" aria-label="Previous Testimonial">←</button>
+
+          <div class="testimonial-stack">
+            <div class="stack-card stack-back-2" aria-hidden="true"></div>
+            <div class="stack-card stack-back-1" aria-hidden="true"></div>
+
+            <article class="testimonial-card" id="testimonialCard" aria-live="polite">
+              <div class="testimonial-author">
+                <div class="author-avatar" id="testimonialAvatar">RM</div>
+                <div class="author-meta">
+                  <strong id="testimonialName">Rohan Mehta</strong>
+                  <span id="testimonialRole">Co-Founder, Nexa Labs</span>
+                </div>
+              </div>
+              <blockquote class="testimonial-quote" id="testimonialQuote">
+                "Shinzo Group of Technologies brought remarkable clarity to our platform roadmap. Their products integrated cleanly into our workflow and cut deployment overhead right away."
+              </blockquote>
+            </article>
+          </div>
+
+          <button type="button" class="carousel-btn carousel-btn-accent" id="nextTestimonialBtn" aria-label="Next Testimonial">→</button>
+        </div>
+
+        <div class="testimonial-dots" id="testimonialDots" role="tablist" aria-label="Testimonial slides"></div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         INSIGHTS / RESOURCES ROW (Matches "Read articles" in reference)
+         ===================================================================== -->
+    <section class="section insights-section">
+      <div class="container">
+        <div class="insights-head">
+          <div>
+            <h2 class="section-title left">Insights &amp; updates</h2>
+            <p class="section-subtitle left">Notes on products, platforms, and engineering craft.</p>
+          </div>
+          <div class="insights-controls">
+            <a href="#support" class="btn-pill btn-pill-accent">
+              View All
+              <span class="btn-circle-arrow" aria-hidden="true">→</span>
+            </a>
+            <div class="arrow-pair">
+              <button type="button" class="mini-arrow" id="insightPrevBtn" aria-label="Scroll articles left">←</button>
+              <button type="button" class="mini-arrow" id="insightNextBtn" aria-label="Scroll articles right">→</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="insights-track" id="insightsTrack">
+          <article class="insight-card">
+            <div class="insight-img-wrap">
+              <img src="assets/article-waves.jpg" alt="Abstract iridescent ribbons" />
+            </div>
+            <h3 class="insight-title">Building resilient multi-product platforms from day one</h3>
+            <div class="insight-meta">
+              <span>24 Dec, 2026</span>
+              <a href="#support" class="read-link">Read Now ↗</a>
+            </div>
+          </article>
+
+          <article class="insight-card">
+            <div class="insight-img-wrap">
+              <img src="assets/showcase-cloud.jpg" alt="Dark layered architectural waves" />
+            </div>
+            <h3 class="insight-title">Designing clean API ecosystems for growing partner networks</h3>
+            <div class="insight-meta">
+              <span>12 Dec, 2026</span>
+              <a href="#support" class="read-link">Read Now ↗</a>
+            </div>
+          </article>
+
+          <article class="insight-card">
+            <div class="insight-img-wrap">
+              <img src="assets/article-light.jpg" alt="Warm sunlit gradient curve" />
+            </div>
+            <h3 class="insight-title">How modular UX cuts onboarding time across enterprise suites</h3>
+            <div class="insight-meta">
+              <span>01 Dec, 2026</span>
+              <a href="#support" class="read-link">Read Now ↗</a>
+            </div>
+          </article>
+
+          <article class="insight-card">
+            <div class="insight-img-wrap">
+              <img src="assets/showcase-design.jpg" alt="Minimal architectural paper folds" />
+            </div>
+            <h3 class="insight-title">Scaling cloud operations with dependable observability</h3>
+            <div class="insight-meta">
+              <span>18 Nov, 2026</span>
+              <a href="#support" class="read-link">Read Now ↗</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SUPPORT SECTION
+         ===================================================================== -->
+    <section class="section support-section" id="support">
+      <div class="container">
+        <div class="support-box">
+          <div class="support-info">
+            <h2 class="support-title">Need Support?</h2>
+            <p class="support-desc">
+              Have a question about our products, partnership opportunities, or platform onboarding? Reach out and our team will respond promptly.
+            </p>
+            <div class="support-channels">
+              <div class="channel-item">
+                <strong>General &amp; Sales</strong>
+                <span>hello@shinzogroup.example</span>
+              </div>
+              <div class="channel-item">
+                <strong>Technical Support</strong>
+                <span>support@shinzogroup.example</span>
+              </div>
+            </div>
+          </div>
+
+          <form class="support-form" id="supportForm" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="supportName">Name</label>
+                <input type="text" id="supportName" name="name" placeholder="Your full name" required />
+              </div>
+              <div class="field">
+                <label for="supportEmail">Email</label>
+                <input type="email" id="supportEmail" name="email" placeholder="you@company.com" required />
+              </div>
+            </div>
+            <div class="field">
+              <label for="supportTopic">Topic</label>
+              <select id="supportTopic" name="topic">
+                <option value="products">Product Inquiry</option>
+                <option value="partners">Partnership</option>
+                <option value="technical">Technical Support</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="supportMsg">Message</label>
+              <textarea id="supportMsg" name="message" rows="3" placeholder="Tell us how we can help..." required></textarea>
+            </div>
+            <button type="submit" class="btn-pill btn-pill-accent" id="supportSubmitBtn">
+              Send Message
+              <span class="btn-circle-arrow" aria-hidden="true">→</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       DARK FOOTER (Matches reference UI)
+       ===================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#home" class="brand footer-brand-link">
+          <img src="assets/sgt-logo.png" alt="SGT Logo" class="brand-logo" />
+          <div class="brand-text">
+            <span class="brand-name">Shinzo Group of Technologies</span>
+            <span class="brand-sub">Technology Products and Platforms Company</span>
+          </div>
+        </a>
+      </div>
+
+      <nav class="footer-links" aria-label="Footer Navigation">
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+        <a href="#partners">Our Partners</a>
+        <a href="#support">Support</a>
+      </nav>
+
+      <div class="footer-copy">
+        &copy; 2026 Shinzo Group of Technologies. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       SIGN UP / LOG IN MODAL (Triggered from top-right corner)
+       ===================================================================== -->
+  <div class="modal-backdrop" id="authModal" role="dialog" aria-modal="true" aria-labelledby="authModalTitle" aria-hidden="true">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="closeAuthModal" aria-label="Close modal">×</button>
+
+      <div class="modal-brand">
+        <img src="assets/sgt-logo.png" alt="SGT Logo" class="modal-logo" />
+        <span class="modal-brand-name">Shinzo Group of Technologies</span>
+      </div>
+
+      <div class="auth-tabs" role="tablist">
+        <button type="button" class="auth-tab active" data-auth-mode="signup" role="tab" aria-selected="true">Sign Up</button>
+        <button type="button" class="auth-tab" data-auth-mode="login" role="tab" aria-selected="false">Log In</button>
+      </div>
+
+      <h2 class="modal-title" id="authModalTitle">Create your account</h2>
+      <p class="modal-subtitle" id="authModalSubtitle">Get early access to Shinzo products and platforms.</p>
+
+      <form class="auth-form" id="authForm" novalidate>
+        <div class="field signup-only">
+          <label for="authName">Full Name</label>
+          <input type="text" id="authName" placeholder="e.g. Aarav Sharma" />
+        </div>
+        <div class="field">
+          <label for="authEmail">Work Email</label>
+          <input type="email" id="authEmail" placeholder="name@company.com" required />
+        </div>
+        <div class="field signup-only">
+          <label for="authCompany">Company <span class="optional-label">(optional)</span></label>
+          <input type="text" id="authCompany" placeholder="Your organization" />
+        </div>
+        <div class="field">
+          <label for="authPassword">Password</label>
+          <input type="password" id="authPassword" placeholder="Minimum 6 characters" required minlength="6" />
+        </div>
+
+        <p class="form-error" id="authError" role="alert"></p>
+
+        <button type="submit" class="btn-modal-submit" id="authSubmitBtn">
+          Create Account
+          <span aria-hidden="true">→</span>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       PRODUCT DETAIL MODAL
+       ===================================================================== -->
+  <div class="modal-backdrop" id="productModal" role="dialog" aria-modal="true" aria-labelledby="productModalTitle" aria-hidden="true">
+    <div class="modal-card modal-card-wide">
+      <button type="button" class="modal-close" id="closeProductModal" aria-label="Close product details">×</button>
+      <span class="product-modal-badge" id="productModalBadge">01 · Platform</span>
+      <h2 class="modal-title" id="productModalTitle">Cloud Platforms</h2>
+      <p class="modal-subtitle" id="productModalDesc"></p>
+      <ul class="check-list product-modal-list" id="productModalFeatures"></ul>
+      <div class="product-modal-actions">
+        <button type="button" class="btn-pill btn-pill-accent" id="productModalSignup">
+          Request Access
+          <span class="btn-circle-arrow" aria-hidden="true">→</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
